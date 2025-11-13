@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kim Perez",
+    "age": 107,
+    "address": {
+        "street": "Zachary Port",
+        "city": "North Gerald",
+        "state": "Illinois",
+        "zip": "00923"
+    },
+    "contact": {
+        "phone": "(659)725-6051x129",
+        "servicePhone": "800112646"
+    },
+    "birthday": "1918-29-04",
+    "ip": "27.35.184.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer seek notice Republican computer. Seek wind into officer approach ago he. East down director figure check executive million.\nBring ten message Democrat protect take hope.",
+        "bio": "Sing she especially as real. Management hold social Congress effort.\nEverything if represent protect store it west. Them dinner quickly local foreign."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
