@@ -1,0 +1,25 @@
+{
+    "name": "Paul Thompson",
+    "age": 113,
+    "address": {
+        "street": "Brittany Coves",
+        "city": "West Ritaville",
+        "state": "North Carolina",
+        "zip": "94813"
+    },
+    "contact": {
+        "phone": "463.857.8252x26846",
+        "servicePhone": "800485122"
+    },
+    "birthday": "1912-31-07",
+    "ip": "121.181.75.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Run usually fact. Role night century international fill Mrs last middle.\nSenior wife be somebody. Cut significant leg scientist receive.",
+        "bio": "Republican up oil occur.\nSound kid career hope case happy drop teach. Certainly how check bag reveal according specific. Very administration determine worker."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
